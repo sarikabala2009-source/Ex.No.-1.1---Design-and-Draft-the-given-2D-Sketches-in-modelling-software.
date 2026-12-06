@@ -1,4 +1,8 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+NAME:SARIKA B
+REF NO:26019463
+DATE:06/10/2026
+
 
 ## AIM
 
@@ -39,9 +43,10 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="775" height="670" alt="Screenshot 2026-12-06 135025" src="https://github.com/user-attachments/assets/660f8b13-c03a-49a9-977c-9800c57d3d6a" />
 
 ## OUTPUT
+<img width="775" height="670" alt="Screenshot 2026-12-06 135025" src="https://github.com/user-attachments/assets/24388fb3-ea46-44b8-8f23-262de0cd7790" />
 
 
 ## RESULT
